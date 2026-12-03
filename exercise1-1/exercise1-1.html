@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDM1 - W9P2 - Exercise 1.1</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="../lib/main-styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+    <script src="../lib/p5.js"></script>
+  </head>
+
+  <body>
+    <h1>Exercise 1.1</h1>
+    <p>Your sketch:</p>
+    <div class="guidance">
+        <h2>Instructions</h2>
+        <div>
+            <p>Your task is to implement the Pong-inspired bat and ball game you planned in lecture today. If 
+                you missed class or you need a refresher, you can find the specification for the game on the VLE page for Week 9 Lecture 1.
+            </p>
+            <p>The complete gameplay:</p>
+            <p>
+                <video width="600" height="600" controls>
+                    <source src="./assets/fasterPong.mov" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </p>
+        </div>
+        <div>
+            <button class="btn btn-primary hint" type="button" data-bs-toggle="collapse" data-bs-target="#hint" aria-expanded="false" aria-controls="hint">
+                Hint
+            </button>
+            <div class="collapse" id="hint">
+                <div class="card card-body">
+                    <p>If you're not sure where to start, read the specification on the VLE carefully, then run through the steps covered in lecture:</p>
+                    <ul>
+                        <li><strong>How can the task be broken into manageable chunks?</strong> The specification itself should give 
+                        you clues--it's already broken down into bullet points, paragraphs, and sentences. Use these to organise the individual 
+                        parts of the overall game implementation. You may find it helpful to add each step as comments in your sketch.js file.</li>
+                        <li><strong>What data will you need to keep track of across frames?</strong> This will include things like locations, speeds etc.</li>
+                        <li><strong>What data structures will you need?</strong> This refers to how you store and use the data identified in the previous step. Will you 
+                        need primitive variables or perhaps classes?</li>
+                        <li><strong>If user interaction is involved, how will you handle it?</strong> This refers to whether you will need to use event <em>functions</em> or 
+                        event <em>variables</em>. Event variables (e.g. <code>keyIsPressed</code>) are better for <em>continuous</em> actions--things you want to repeatedly 
+                        happen as long as the event is ongoing. Event functions (e.g. <code>keyIsPressed()</code>) are better for <em>discrete</em>, one-time actions--things you 
+                        want to happen exactly once when the event happens. You don't have to match the video. Decide how you want the bat to move in your implementation then choose 
+                    the appropriate approach.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="sketch.js"></script>
+  </body>
+</html>
